@@ -1,0 +1,1 @@
+idea came from: https://en.wikipedia.org/wiki/Naval_Communication_Station_Harold_E._Holt#/media/File:Trideco.png
