@@ -41,25 +41,3 @@ for i in range(1,3):
 
 tr.hideturtle()
 turtle.done()
-# #move pen to the center
-# tr.penup()
-# tr.left(120)
-# tr.forward(100) 
-# center_position = tr.position()
-# center_heading = tr.heading()
-# tr.pendown()
-
-# # eternal lines
-# for i in range(3):
-#     # reset position
-#     tr.penup()
-#     tr.setposition(center_position)
-#     tr.setheading(center_heading)
-    
-#     # draw line
-#     tr.pendown()
-#     tr.left(120 * i)
-#     tr.forward(100)
-
-# tr.hideturtle()
-# turtle.done()

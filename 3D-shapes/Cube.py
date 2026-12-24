@@ -26,7 +26,7 @@ center_position = tr.position()
 center_heading = tr.heading()
 tr.pendown()
 
-# eternal lines
+# internal lines
 for i in range(3):
     # reset position
     tr.penup()
